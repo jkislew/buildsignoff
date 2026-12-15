@@ -1,0 +1,5 @@
+Klinik Sehat - Foundation evidence bundle v1 (demo)
+- Pile cap and tie-beam concrete cube test: 28-day strength 24.1 MPa (target K-225)
+- Waterproofing membrane installed on all footings, photo set F-01..F-18
+- As-built footing dimensions checked against drawing S-101 rev C
+- Termite treatment certificate attached

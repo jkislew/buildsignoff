@@ -1,0 +1,4 @@
+Klinik Sehat - Structure evidence bundle v1 (demo)
+- Columns and ring beams cast, cube test 23.8 MPa
+- Roof frame erected; tiles installed on south slope
+- North slope tiles pending replacement (cracked batch)
