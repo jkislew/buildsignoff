@@ -2,8 +2,9 @@
 
 **A construction milestone counts as done only with three signatures on the same locked spec.**
 
-**Live on Onyx testnet (v2):** https://onyx.testnets.gno.land/r/g1g374cr4apc3k8pc5szduxwvzhxzew44wkwk8r4/termin
-**Realm path:** `gno.land/r/g1g374cr4apc3k8pc5szduxwvzhxzew44wkwk8r4/termin`
+**Live on Onyx testnet (v2.1, current):** https://onyx.testnets.gno.land/r/g1g374cr4apc3k8pc5szduxwvzhxzew44wkwk8r4/terminv21
+**Realm path:** `gno.land/r/g1g374cr4apc3k8pc5szduxwvzhxzew44wkwk8r4/terminv21`
+**v2 (kept live):** https://onyx.testnets.gno.land/r/g1g374cr4apc3k8pc5szduxwvzhxzew44wkwk8r4/termin
 **v1 (BuildSignoff, kept live):** https://onyx.testnets.gno.land/r/g1g374cr4apc3k8pc5szduxwvzhxzew44wkwk8r4/buildsignoff
 **Mainnet:** deployment pending the hackathon's mainnet GNOT batch (same deployer key, per the Dec 11 organizer update) — the mainnet link will be added at the top of the DoraHacks build details as instructed.
 
@@ -58,6 +59,27 @@ Realm deployed at height **1890451** from the same deployer key as v1. Project #
 
 Open the realm and click the project: the board shows **60.0% certified**, every locked checklist with its match status, the agent verdicts, and the frozen rev 1 dispute record (evidence hash, `concern` verdict, freeze reason) preserved under the approved rev 2. Checklist and evidence bundles live in [`evidence-v2/`](evidence-v2/) — their SHA-256 hashes match the hashes recorded on-chain, so anyone can verify exactly which spec and which evidence each signature referred to.
 
+## v2.1 — hardened, 3 projects / 30 milestones (17 Dec 2026)
+
+v2.1 ([`termin-v21/`](termin-v21/), realm `terminv21`, deployed Onyx height
+1911045, gpas auto-approver passed) hardens v2 after an adversarial review:
+markdown-link injection in Render is escaped including the evidence URL; a
+registered agent attester can no longer be skipped — human sign-off aborts
+until the current revision is attested; project scope locks after the first
+approval and every milestone records the height its checklist was locked;
+hashes must be exactly `sha256:` plus 64 hex; a dispute-freeze snapshot also
+preserves the evidence URL and contractor note. **29/29 tests pass.**
+
+Seeded live with **3 projects, 30 milestones** ([`evidence-v21/`](evidence-v21/)
+checklists + evidence bundles, hashes match on-chain), four separate party
+keys, ~110 on-chain transactions: Klinik Sehat clinic **47.0%** certified
+(4/10 approved, roof milestone frozen in dispute), Rumah Tinggal house
+**56.0%** (5/10, one freeze answered by a certified revision 2), Ruko
+Fit-Out shophouse **32.0%** (3/10, fire-safety frozen, HVAC carrying a
+public agent FAIL verdict awaiting human decision). Board totals:
+12 approved, 2 frozen, 10 submitted (attested/submitted awaiting sign-off),
+6 planned.
+
 v1 remains live and untouched at the `buildsignoff` path (60.0% certified, 8 tests) as the safeguard submission; v2 is the same codebase evolved, in [`termin/`](termin/).
 
 ## API (v2)
@@ -77,7 +99,7 @@ v1 remains live and untouched at the `buildsignoff` path (60.0% certified, 8 tes
 | `FrozenRevisions(milestoneID) int` | anyone (query) | dispute-history depth |
 | `Render(path)` | anyone (query) | `""` = project board, `"project/<id>"` = project page |
 
-## Tests — 24 passing (v2), including attack tests
+## Tests — 29 passing (v2.1) / 24 passing (v2), including attack tests
 
 Requires the Gno toolchain v1.8.1. Note: the prebuilt binaries ship with a CI `GNOROOT` that does not exist locally, so point `GNOROOT` at a source checkout of the same tag:
 
