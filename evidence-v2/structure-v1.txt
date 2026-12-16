@@ -1,0 +1,8 @@
+EVIDENCE rev1 — Structure & roof, Klinik Sehat Semarang
+Checklist: checklist-structure.txt (hash locked on-chain, must match)
+1. Column verticality within 5 mm, survey sheet SV-31
+2. Ring beams monolithic, pour log 14 Dec
+3. Roof frame bolted per S-204, photos R-01..R-09
+4. Tiles installed both slopes; batch certificate to follow
+5. Leak test scheduled after tile completion
+Contractor statement: structure and roof complete per locked checklist.

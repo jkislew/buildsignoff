@@ -1,0 +1,7 @@
+EVIDENCE rev1 — Roofing finish & MEP rough-in, Klinik Sehat Semarang
+Checklist: checklist-roofing-mep.txt (hash locked on-chain, must match)
+1. Conduit per E-110, continuity tested all circuits, sheet E-T07
+2. Plumbing pressure test 6 bar / 2 h held, gauge photos P-01..P-04
+3. Medical gas route sleeved and capped, photos M-01..M-03
+4. Flashing sealed at 6 penetrations, photos R-20..R-25
+Contractor statement: MEP rough-in complete per locked checklist.

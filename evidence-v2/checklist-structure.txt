@@ -1,0 +1,8 @@
+TERMIN SPEC CHECKLIST — Structure & roof (locked before work starts)
+Project: Klinik Sehat, two-storey clinic, Semarang
+1. Columns verticality within 5 mm per floor
+2. Ring beams cast monolithic with slab, no cold joints
+3. Roof frame connections bolted per drawing S-204
+4. Roof tiles: no cracked tiles on either slope, batch certificate attached
+5. Leak test passed over full roof area
+Evidence must answer every item above; checklist hash is locked on-chain.

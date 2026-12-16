@@ -1,0 +1,7 @@
+TERMIN SPEC CHECKLIST — Roofing finish & MEP rough-in (locked before work)
+Project: Klinik Sehat, two-storey clinic, Semarang
+1. Electrical conduit routes per drawing E-110, continuity tested
+2. Plumbing pressure test 6 bar held for 2 hours, gauge photos attached
+3. Medical gas route sleeved through slab, caps sealed
+4. Roof flashing sealed at all penetrations
+Evidence must answer every item above; checklist hash is locked on-chain.

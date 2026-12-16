@@ -1,0 +1,7 @@
+TERMIN SPEC CHECKLIST — Finishing & handover (locked before work starts)
+Project: Klinik Sehat, two-storey clinic, Semarang
+1. Plaster flatness within 3 mm under 2 m straightedge
+2. Paint two coats, colour code per owner approval sheet
+3. Sanitary ware installed, traps water-sealed, no leaks at joints
+4. Final joint inspection signed by architect and owner on site
+Evidence must answer every item above; checklist hash is locked on-chain.

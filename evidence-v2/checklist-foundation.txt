@@ -1,0 +1,8 @@
+TERMIN SPEC CHECKLIST — Foundation & footings (locked before work starts)
+Project: Klinik Sehat, two-storey clinic, Semarang
+1. Pile caps cast to drawing S-101 rev C, cover >= 75 mm
+2. Tie beams 300x500, rebar D16 verified before pour
+3. Concrete cube test >= 24 MPa at 28 days, lab sheet attached
+4. Waterproofing membrane laps >= 100 mm, photographed F-01..F-18
+5. Backfill compacted in 200 mm layers
+Evidence must answer every item above; checklist hash is locked on-chain.

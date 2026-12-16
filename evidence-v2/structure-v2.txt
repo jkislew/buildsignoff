@@ -1,0 +1,8 @@
+EVIDENCE rev2 — Structure & roof, Klinik Sehat Semarang (after freeze)
+Checklist: checklist-structure.txt (same locked hash as rev1)
+Frozen rev1 dispute: cracked tiles on north slope.
+Fix: 14 cracked north-slope tiles replaced from certified batch,
+batch certificate CERT-T88 attached, photos R-10..R-16.
+Leak test over full roof passed, 30 min hose test, no ingress.
+Column verticality re-surveyed within 5 mm, sheet SV-32.
+Contractor statement: dispute items closed, checklist fully answered.

@@ -1,0 +1,8 @@
+EVIDENCE rev1 — Foundation & footings, Klinik Sehat Semarang
+Checklist: checklist-foundation.txt (hash locked on-chain, must match)
+1. Pile caps to S-101 rev C, cover measured 75-80 mm, photos F-01..F-06
+2. Tie beams 300x500 D16, pre-pour photos F-07..F-10
+3. Cube test 24.1 MPa at 28 days, lab sheet LAB-2214 attached
+4. Membrane laps 100-120 mm, photos F-11..F-18
+5. Backfill compacted 200 mm layers, density spot checks passed
+Contractor statement: foundation complete per locked checklist.
